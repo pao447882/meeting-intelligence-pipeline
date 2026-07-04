@@ -1,0 +1,29 @@
+{
+  "sections": {
+    "meeting_summary": "Meeting Summary",
+    "evergreen": "Evergreen Insights",
+    "change_log": "Change Log",
+    "data_insight": "Data Insight"
+  },
+  "worksheets": {
+    "evergreen": "Evergreen Insights",
+    "change_log": "Change Log",
+    "insight_inbox": "Insight Inbox",
+    "work_cards": "Work Cards"
+  },
+  "columns": {
+    "card_id": "card_id",
+    "topic": "topic",
+    "date": "meeting_date",
+    "content": "content",
+    "finding": "finding",
+    "summary": "summary",
+    "present_min": "present_min",
+    "question_count": "question_count",
+    "question_note": "question_note",
+    "error_count": "error_count",
+    "error_note": "error_note",
+    "business_lead": "is_business_lead",
+    "business_lead_note": "business_lead_note"
+  }
+}

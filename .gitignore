@@ -1,0 +1,14 @@
+.env
+credentials.json
+config.json
+pipeline_state.json
+*.json.state
+__pycache__/
+.pytest_cache/
+.venv/
+recordings/
+knowledge_base/
+output/
+*.wav
+*.m4a
+*.mp3
